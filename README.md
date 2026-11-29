@@ -1,6 +1,6 @@
 <!-- ============ HEADER ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=220&section=header&text=Parshpinder%20Singh&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%E2%80%A2%20Exploring%20LLMs%20%26%20AI&descAlignY=56&descSize=18&animation=fadeIn" width="100%" alt="Header banner" />
+  <img src="./header.svg" width="100%" alt="Header banner" />
 </p>
 
 <p align="center">
@@ -81,5 +81,5 @@ Going deeper into **LLMs and AI engineering**: building agents, retrieval-augmen
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,50:1e3a8a,100:0f172a&height=120&section=footer" width="100%" alt="Footer" />
+  <img src="./footer.svg" width="100%" alt="Footer" />
 </p>
