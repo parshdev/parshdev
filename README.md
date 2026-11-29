@@ -1,17 +1,78 @@
-### Hi, I'm Parshpinder Singh
+<!-- ============ HEADER ============ -->
+<p align="center">
+  <img src="./header.svg" width="100%" alt="Header banner" />
+</p>
 
-Full-stack developer working mainly in TypeScript, React and NestJS. I build products end to end: APIs, background jobs, databases and the interfaces people use every day. Lately I've been going deeper into LLMs and AI engineering.
+<p align="center">
+  <a href="https://github.com/parshdev">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=900&color=3B82F6&center=true&vCenter=true&width=640&lines=Full-Stack+Developer;Diving+deep+into+LLMs+%26+AI+agents+%F0%9F%A4%96;Currently+shipping+ShipState+%F0%9F%9A%A2;Open+to+freelance+%26+full-time+roles" alt="Typing intro" />
+  </a>
+</p>
 
-#### Currently building
+<p align="center">
+  <a href="mailto:parshpindersingh.dev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Open_to_work-22C55E?style=for-the-badge&logo=handshake&logoColor=white" alt="Open to work" />
+</p>
 
-**ShipState**: a work tracker for software teams that shows whether each change has really shipped, from uncommitted to committed, pushed, on dev and on prod. NestJS API and worker, React app, MySQL with Drizzle ORM, and strict data separation between companies. In private development, public soon.
+<br />
 
-#### What I work with
+<!-- ============ ABOUT ============ -->
+## 👨‍💻 About Me
 
-- **Backend:** Node.js, NestJS, MySQL, Drizzle ORM, background workers
-- **Frontend:** React, Vite, Tailwind CSS, Framer Motion
-- **Exploring:** LLMs, AI agents, RAG
+I'm a full-stack developer working mainly in TypeScript, React and NestJS. I build products end to end: APIs, background jobs, databases and the interfaces people use every day.
 
-#### Get in touch
+- 🚢 Currently building **ShipState**, a work tracker that knows whether each change has really shipped
+- 🤖 Going deeper into **LLMs, AI agents, RAG and prompt engineering**
+- 🔒 I care about multi-tenant security, tested code and clean docs
+- 🤝 Open to freelance projects, full-time roles and collaborations
 
-Open to freelance projects, full-time roles and collaborations: [parshpindersingh.dev@gmail.com](mailto:parshpindersingh.dev@gmail.com)
+<br />
+
+<!-- ============ TECH STACK ============ -->
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,vite,tailwind,nodejs,nestjs,mysql,git,github,vercel&perline=11" alt="Tech stack" />
+</p>
+
+<br />
+
+<!-- ============ FEATURED PROJECTS ============ -->
+## 🚀 Projects
+
+### 🚢 ShipState &nbsp;<img src="https://img.shields.io/badge/status-in%20development-f59e0b?style=flat-square" alt="In development" />
+**A work tracker for software teams — follow-ups, issues and tasks, and whether each change has really shipped.**
+
+Every change carries a ship state: `uncommitted → committed → pushed → on dev → on prod`.
+
+- **Today page** for each person: overdue, due, urgent and in-progress work, in their own time zone
+- **Quick add:** press `C` and type one line, like `issue: Acme checkout fails #backend !high @sam`
+- **Board and table views** with drag-and-drop, saved filters and bulk edits
+- **Multi-company platform:** each company's data is kept apart, and every endpoint has a cross-company access test
+- **Morning email** at 8:00 local time with the follow-ups that need you, sent by a background worker
+
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black" />
+</p>
+
+<br />
+
+<!-- ============ AI ============ -->
+## 🤖 Where I'm Heading
+
+Going deeper into **LLMs and AI engineering**: building agents, retrieval-augmented generation (RAG) and AI features that plug into real products like ShipState.
+
+<br />
+
+<!-- ============ FOOTER ============ -->
+<p align="center">
+  <i>ShipState goes public soon. Want early access or to talk shop? <a href="mailto:parshpindersingh.dev@gmail.com">Say hi</a> 👋</i>
+</p>
+
+<p align="center">
+  <img src="./footer.svg" width="100%" alt="Footer" />
+</p>
