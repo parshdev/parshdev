@@ -1,6 +1,6 @@
 <!-- ============ HEADER ============ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=220&section=header&text=Hi%2C%20I'm%20Parshpinder%20Singh&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%E2%80%A2%20Exploring%20LLMs%20%26%20AI&descAlignY=56&descSize=18&animation=fadeIn" width="100%" alt="Header banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=220&section=header&text=Parshpinder%20Singh&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%E2%80%A2%20Exploring%20LLMs%20%26%20AI&descAlignY=56&descSize=18&animation=fadeIn" width="100%" alt="Header banner" />
 </p>
 
 <p align="center">
@@ -64,22 +64,6 @@ Every change carries a ship state: `uncommitted → committed → pushed → on 
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black" />
-</p>
-
-<br />
-
-### 🎨 [Ajaypal Sandhu — Portfolio](https://github.com/parshdev/ajaypal-sandhu-portfolio)
-**A polished single-page portfolio with smooth motion and a content-driven project gallery.**
-
-- Built with React, Vite, Tailwind CSS and Framer Motion
-- All projects come from one data file, so new work takes a minute to add
-- Deploys to Vercel in one click
-
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" />
 </p>
 
 <br />
